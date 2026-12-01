@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+PyJWT
+pymupdf
+qrcode
+pillow
+imageio-ffmpeg
+emergentintegrations
