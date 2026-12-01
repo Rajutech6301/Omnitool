@@ -6,4 +6,3 @@ pymupdf
 qrcode
 pillow
 imageio-ffmpeg
-emergentintegrations
