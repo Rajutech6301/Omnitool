@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+PyJWT
+pymupdf
+qrcode
+pillow
+imageio-ffmpeg
+deep-translator
+requests
+psycopg2-binary
